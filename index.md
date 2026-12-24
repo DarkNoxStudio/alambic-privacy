@@ -6,7 +6,7 @@ This policy explains what data is processed when you play Alembic, a mobile game
 
 ## 1. No account
 
-Alembic does not require an account and never asks for your name, email address or phone number. We do not operate any game server. Some data is processed by the service providers described below; game statistics, if you allow them, are made available to us through Unity Analytics and Google Analytics for Firebase.
+Alembic does not require an account and never asks for your name, email address or phone number. We do not operate any game server. Some data is processed by the service providers described below; game statistics, if you allow them, are made available to us through Google Analytics for Firebase.
 
 ## 2. Data stored on your device
 
@@ -40,9 +40,9 @@ If you refuse personalized advertising, ads may still be shown but this refusal 
 
 ## 5. Game statistics (only with your permission)
 
-If you allow game statistics, Unity Analytics (Unity Technologies) and Google Analytics for Firebase (Google) collect information that helps us understand how the game is played and improve it:
+If you allow game statistics, Google Analytics for Firebase (Google) collects information that helps us understand how the game is played and improve it:
 
-- randomly generated installation identifiers (one per service) and session identifiers;
+- a randomly generated installation identifier and session identifiers;
 - game events: tutorial steps completed, stations unlocked and their milestones, apprentices hired, upgrades, goals and moves, chests and eggs opened, purchases made in the game, offers displayed, ads requested and completed, offline earnings, rating invitation, and time played;
 - technical information: device model, operating system, processor and graphics chip, memory, screen, battery level, device volume, language, game version, and diagnostics;
 - the approximate location derived from your IP address.
@@ -51,9 +51,11 @@ If you also accepted personalized advertising in Google's message, Google Analyt
 
 Collection does not start before you agree and stops when you withdraw your agreement; events already recorded while you agreed may still be sent at that moment.
 
-**Deletion.** In Settings → Vos données, "Supprimer mes statistiques" (Delete my statistics) stops the collection, asks Unity to delete the statistics already sent from your installation and resets the Google Analytics for Firebase identifier on your device. To have the statistics already sent to Google deleted, contact us (section 11) and we will delete them.
+**Deletion.** In Settings → Vos données, "Supprimer mes statistiques" (Delete my statistics) stops the collection and erases the statistics data and the installation identifier kept on your device. The statistics already sent to Google are deleted at the end of the retention period below. For any other request about them, contact us (section 11).
 
-**Retention.** Google Analytics for Firebase keeps event-level statistics for 2 months, then only aggregated reports remain. Unity Analytics keeps statistics according to Unity's retention policy (link in section 7). Statistics are deleted earlier if you request it.
+**Earlier versions.** Versions of the game up to 1.0.0 (build 8) also sent these statistics to Unity Analytics (Unity Technologies). The game no longer does. To have statistics sent by an earlier version deleted, contact us (section 11).
+
+**Retention.** Google Analytics for Firebase keeps event-level statistics for 2 months, then deletes them in its next monthly clean-up; only aggregated reports remain.
 
 ## 6. In-app purchases
 
@@ -63,7 +65,7 @@ The game uses Unity In-App Purchasing, which may send Unity technical and purcha
 
 ## 7. Service providers
 
-- Unity (LevelPlay, Unity Ads, Analytics, In-App Purchasing): https://unity.com/legal/game-player-and-app-user-privacy-policy
+- Unity (LevelPlay, Unity Ads, In-App Purchasing): https://unity.com/legal/game-player-and-app-user-privacy-policy
 - Google (Google Play, Google Analytics for Firebase): https://policies.google.com/privacy and https://firebase.google.com/support/privacy
 
 These companies may process data outside your country. Their policies describe the safeguards that apply.
@@ -74,7 +76,7 @@ Alembic is not directed to children under 13, and we do not knowingly collect an
 
 ## 9. Your rights
 
-Depending on where you live (for example under the GDPR in the European Union), you may have the right to access, correct, delete, restrict or object to the processing of your personal data, and to withdraw your consent at any time. You can withdraw your consent and request the deletion of your statistics in the game. For any other request, contact us at studio.darknox@gmail.com; requests about advertising or purchase data may also be sent to Unity or Google (links above). You may lodge a complaint with your local data protection authority.
+Depending on where you live (for example under the GDPR in the European Union), you may have the right to access, correct, delete, restrict or object to the processing of your personal data, and to withdraw your consent at any time. You can withdraw your consent and erase your statistics identifier in the game. For any other request, contact us at studio.darknox@gmail.com; requests about advertising or purchase data may also be sent to Unity or Google (links above). You may lodge a complaint with your local data protection authority.
 
 ## 10. Changes
 
