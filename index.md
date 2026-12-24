@@ -1,6 +1,6 @@
 # Privacy Policy – Alembic
 
-*Last updated: December 4, 2026*
+*Last updated: December 24, 2026*
 
 This policy explains what data is processed when you play Alembic, a mobile game published by DarkNox Studio ("we", "us").
 
@@ -10,7 +10,11 @@ Alembic does not require an account and never asks for your name, email address 
 
 ## 2. Data stored on your device
 
-Your progress (in-game currency, stations, upgrades, items, settings, purchases and your consent choices) is stored on your device. It is deleted if you uninstall the game. Resetting the game from the settings erases your progress but keeps your purchases, settings and consent choices.
+Your progress (in-game currency, stations, upgrades, items, settings, purchases and your consent choices) is stored on your device. Uninstalling the game deletes it from your device.
+
+If backup is turned on in your Android settings, Android also keeps a copy of this progress in your own Google account, and can copy it directly to a new phone, so that you can find your game again after reinstalling it or changing phones. This copy is managed by Google: we have no access to it. You can turn backup off or delete the copy in your Google settings.
+
+Resetting the game from the settings erases your progress but keeps your purchases, settings and consent choices.
 
 ## 3. Your choices
 
@@ -39,7 +43,7 @@ If you refuse personalized advertising, ads may still be shown but this refusal 
 If you allow game statistics, Unity Analytics (Unity Technologies) and Google Analytics for Firebase (Google) collect information that helps us understand how the game is played and improve it:
 
 - randomly generated installation identifiers (one per service) and session identifiers;
-- game events: stations unlocked and their milestones, apprentices hired, upgrades, goals and moves, chests and eggs opened, purchases made in the game, offers displayed, ads requested and completed, offline earnings, rating invitation, and time played;
+- game events: tutorial steps completed, stations unlocked and their milestones, apprentices hired, upgrades, goals and moves, chests and eggs opened, purchases made in the game, offers displayed, ads requested and completed, offline earnings, rating invitation, and time played;
 - technical information: device model, operating system, processor and graphics chip, memory, screen, battery level, device volume, language, game version, and diagnostics;
 - the approximate location derived from your IP address.
 
